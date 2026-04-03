@@ -1,0 +1,42 @@
+body{ background-color: burlywood;font-family: sans-serif;}
+img {height: 300px;width: 250px;border-radius: 50%;}
+h1 {text-align: center;color: brown;}
+h2 {background-color: aliceblue;padding: 15px;margin: 15px;color: brown;}
+a{text-decoration: none;color: brown;}
+a:hover{color: black;}
+
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;}
+
+ .hero-container {
+  display: flex;
+  align-items: center;}
+
+.information{
+    display: flex;
+    align-items: center;}
+
+
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;}
+
+  .navbar a {
+    display: block;
+    width: 100%;
+    text-align: center;}
+  }
+
+  @media screen and (max-width: 768px) {
+  .hero-container {
+    flex-direction: column-reverse; 
+    text-align: center;
+    padding: 20px;
+  }
+}
+
+
